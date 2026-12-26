@@ -1,0 +1,48 @@
+uuid = "7d80d84a-544f-582b-8c73-ab1bf098c1fa"
+name = "Glass Bell Cathedral"
+category = "Chambers"
+author = "Jardim Sonoro"
+comment = "High-stiffness inharmonic glass bells fed by airy reverse grains and wide diffusion."
+
+[params]
+trajectory = 0
+scene_depth = 0.65
+scene_curve = 0
+density = 0.5
+time = 0.48
+size = 0.22
+shape = 0.72
+pitch = 12
+scatter = 0.38
+media = 0
+freeze = 0
+matter = 0.74
+body = 0
+tune = 64
+structure = 0.64
+brightness = 0.76
+damping = 0.76
+position = 0.62
+filter = 14000
+filter_morph = 0.1
+drive = 0.1
+seed = 1
+seed_level = 0.45
+feedback = 0.34
+fold = 0.08
+pulse_rate = 0.65
+deja_vu = 0.5
+pulse_depth = 0.25
+listen_depth = 0.35
+vactrol = 0.15
+vactrol_decay = 0.48
+space = 0.68
+mix = 0.75
+output = 0
+panic = 0
+
+[scenes]
+a = [0.340, 0.650, 0.500, 0.550, 0.480, 0.850, 0.050, 0.220]
+b = [0.520, 0.220, 0.750, 0.760, 0.640, 0.900, 0.120, 0.380]
+c = [0.680, 0.180, 0.750, 0.850, 0.780, 0.820, 0.200, 0.500]
+d = [0.800, 0.420, 0.500, 0.900, 0.880, 0.700, 0.300, 0.620]

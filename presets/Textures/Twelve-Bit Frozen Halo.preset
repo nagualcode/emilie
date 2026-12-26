@@ -1,0 +1,48 @@
+uuid = "2f799ad4-549d-5d93-ab49-1a374dcdb45a"
+name = "Twelve-Bit Frozen Halo"
+category = "Textures"
+author = "Jardim Sonoro"
+comment = "Vintage 12-bit grains with octave shimmer scatter wrapped in sympathetic strings and wide space."
+
+[params]
+trajectory = 0
+scene_depth = 0.65
+scene_curve = 0
+density = 0.68
+time = 0.44
+size = 0.5
+shape = 0.7
+pitch = 12
+scatter = 0.48
+media = 3
+freeze = 0
+matter = 0.58
+body = 1
+tune = 60
+structure = 0.6
+brightness = 0.72
+damping = 0.72
+position = 0.58
+filter = 11500
+filter_morph = 0.1
+drive = 0.14
+seed = 0
+seed_level = 0.4
+feedback = 0.46
+fold = 0.12
+pulse_rate = 0.85
+deja_vu = 0.65
+pulse_depth = 0.28
+listen_depth = 0.25
+vactrol = 0.12
+vactrol_decay = 0.48
+space = 0.74
+mix = 0.7
+output = 0
+panic = 0
+
+[scenes]
+a = [0.440, 0.580, 0.500, 0.420, 0.420, 0.840, 0.080, 0.280]
+b = [0.680, 0.500, 0.750, 0.600, 0.600, 0.800, 0.160, 0.460]
+c = [0.800, 0.220, 0.750, 0.760, 0.740, 0.720, 0.280, 0.620]
+d = [0.880, 0.160, 0.500, 0.840, 0.850, 0.620, 0.400, 0.740]

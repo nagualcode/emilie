@@ -1,0 +1,48 @@
+uuid = "7cf43c73-5bac-5bca-930b-e1ae06352b59"
+name = "Memory Eroded Drone"
+category = "Autonomous"
+author = "Jardim Sonoro"
+comment = "Breathes on its own: Ghost wavetable drone eroded by scorched cassette, sympathetic strings, and Deja Vu."
+
+[params]
+trajectory = 0.28
+scene_depth = 0.75
+scene_curve = 0
+density = 0.56
+time = 0.62
+size = 0.72
+shape = 0.7
+pitch = 0
+scatter = 0.36
+media = 2
+freeze = 0
+matter = 0.68
+body = 1
+tune = 48
+structure = 0.46
+brightness = 0.52
+damping = 0.78
+position = 0.46
+filter = 4800
+filter_morph = 0.1
+drive = 0.22
+seed = 4
+seed_level = 0.68
+feedback = 0.48
+fold = 0.2
+pulse_rate = 0.28
+deja_vu = 0.5
+pulse_depth = 0.48
+listen_depth = 0.2
+vactrol = 0.24
+vactrol_decay = 0.76
+space = 0.66
+mix = 1
+output = 0
+panic = 0
+
+[scenes]
+a = [0.420, 0.780, 0.500, 0.540, 0.280, 0.560, 0.140, 0.340]
+b = [0.580, 0.680, 0.500, 0.700, 0.480, 0.500, 0.240, 0.480]
+c = [0.720, 0.220, 0.750, 0.820, 0.660, 0.460, 0.380, 0.600]
+d = [0.640, 0.160, 0.250, 0.760, 0.820, 0.380, 0.500, 0.680]

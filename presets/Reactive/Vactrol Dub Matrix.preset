@@ -1,0 +1,48 @@
+uuid = "989e460f-1445-5388-a1dc-a93706a8fe12"
+name = "Vactrol Dub Matrix"
+category = "Reactive"
+author = "Jardim Sonoro"
+comment = "Elastic vactrol gate and diode-folded dub feedback; loud hits drive Trajectory into self-oscillation."
+
+[params]
+trajectory = 0
+scene_depth = 0.65
+scene_curve = 0
+density = 0.38
+time = 0.46
+size = 0.6
+shape = 0.42
+pitch = 0
+scatter = 0.16
+media = 1
+freeze = 0
+matter = 0.34
+body = 2
+tune = 45
+structure = 0.3
+brightness = 0.5
+damping = 0.46
+position = 0.38
+filter = 4200
+filter_morph = 0.28
+drive = 0.46
+seed = 0
+seed_level = 0.45
+feedback = 0.62
+fold = 0.58
+pulse_rate = 2.2
+deja_vu = 0.5
+pulse_depth = 0.22
+listen_depth = 0.72
+vactrol = 0.68
+vactrol_decay = 0.52
+space = 0.4
+mix = 0.62
+output = 0
+panic = 0
+
+[scenes]
+a = [0.240, 0.620, 0.500, 0.180, 0.280, 0.660, 0.180, 0.280]
+b = [0.420, 0.540, 0.500, 0.400, 0.340, 0.520, 0.460, 0.600]
+c = [0.640, 0.420, 0.375, 0.580, 0.580, 0.420, 0.680, 0.780]
+d = [0.780, 0.220, 0.250, 0.700, 0.760, 0.340, 0.840, 0.860]

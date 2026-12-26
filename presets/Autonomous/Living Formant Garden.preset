@@ -1,0 +1,48 @@
+uuid = "632b3d15-7d72-5236-bf2d-ab047dd4626a"
+name = "Living Formant Garden"
+category = "Autonomous"
+author = "Jardim Sonoro"
+comment = "Autonomous harmonic cloud sculpted by shifting spectral formants, gentle vactrol breath, and Deja Vu jumps."
+
+[params]
+trajectory = 0.4
+scene_depth = 0.8
+scene_curve = 0
+density = 0.62
+time = 0.54
+size = 0.58
+shape = 0.68
+pitch = 7
+scatter = 0.44
+media = 1
+freeze = 0
+matter = 0.78
+body = 3
+tune = 55
+structure = 0.56
+brightness = 0.64
+damping = 0.8
+position = 0.52
+filter = 7600
+filter_morph = 0.22
+drive = 0.2
+seed = 4
+seed_level = 0.72
+feedback = 0.44
+fold = 0.18
+pulse_rate = 0.55
+deja_vu = 0.72
+pulse_depth = 0.62
+listen_depth = 0.15
+vactrol = 0.36
+vactrol_decay = 0.64
+space = 0.62
+mix = 1
+output = 0
+panic = 0
+
+[scenes]
+a = [0.440, 0.640, 0.500, 0.660, 0.360, 0.680, 0.120, 0.320]
+b = [0.620, 0.560, 0.645, 0.800, 0.580, 0.620, 0.240, 0.460]
+c = [0.760, 0.240, 0.750, 0.880, 0.740, 0.540, 0.360, 0.560]
+d = [0.540, 0.680, 0.354, 0.740, 0.280, 0.480, 0.460, 0.640]

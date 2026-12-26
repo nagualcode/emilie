@@ -1,0 +1,23 @@
+[vendor]
+name = "Jardim Sonoro"
+id = "com.jardimsonoro"
+url = "https://github.com/nagualcode/emilie"
+au_manufacturer = "JdSn"
+
+[[plugin]]
+name = "EMILIE"
+bundle_id = "emilie"
+crate = "emilie"
+category = "effect"
+midi_input = true
+description = """
+An electroacoustic organism: stereo granular fracture with media patina, \
+physical modal and sympathetic resonance, freezeable spectral formants, \
+dual morphing filter, vactrol dynamics, and continuous scene trajectory. \
+Processes live audio, responds to MIDI, and breathes on its own.
+"""
+fourcc = "Emil"
+au3_subtype = "Emi3"
+au_tag = "Effects"
+vst3_subcategory = "Fx"
+au3_name = "EMILIE (AUv3)"
